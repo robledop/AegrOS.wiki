@@ -1,1 +1,1 @@
-Welcome to the AegrOS wiki.
+Welcome to the AegrOS wiki
